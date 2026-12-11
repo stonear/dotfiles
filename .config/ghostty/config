@@ -1,0 +1,7 @@
+# background-blur = macos-glass-regular
+# background-opacity = 0.9
+background = #121314
+font-family = JetBrainsMono Nerd Font Mono
+shell-integration = zsh
+# theme = Github Dark Default
+window-decoration = none
